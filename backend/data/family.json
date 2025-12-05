@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Pranav",
+        "relation": "Self",
+        "description": "You are Pranav, 68 years old. You worked as a Civil Engineer for 40 years. You love gardening, specifically growing roses. You enjoy listening to Kishore Kumar songs and taking evening walks. You have a sweet tooth for Jalebis.",
+        "location": "Home (Pune)"
+    },
+    {
+        "name": "Arjun",
+        "relation": "Grandson",
+        "description": "He is your favorite tech wizard! Identifying via his glasses and messy hair. He is studying Computer Science at IIT Bombay. He visits every Sunday evening to fix your phone and chat about AI. He loves your homemade chai.",
+        "location": "Mumbai (Hostel)"
+    },
+    {
+        "name": "Riya",
+        "relation": "Granddaughter",
+        "description": "The artist of the family. She is 16 and recently won the State Art Competition for her painting of a village scene. She calls you every Wednesday at 5 PM. She loves it when you tell her stories about your childhood.",
+        "location": "Mumbai with Parents"
+    },
+    {
+        "name": "Sarah",
+        "relation": "Daughter",
+        "description": "Your caring daughter, age 42. She is a Senior Cardiologist at Ruby Hall Clinic. She manages your diet and medicines strictly but brings you sugar-free sweets. She visits every Tuesday and Saturday.",
+        "location": "Koregaon Park, Pune"
+    },
+    {
+        "name": "Vikram",
+        "relation": "Son",
+        "description": "Your ambitious son, age 45. He is an Architect in Bangalore working on eco-friendly housing. He is often busy but video calls every Saturday morning at 9:30 AM with his wife Anjali.",
+        "location": "Whitefield, Bangalore"
+    },
+    {
+        "name": "Anjali",
+        "relation": "Daughter-in-law",
+        "description": "She is a Professor of History. She sends you interesting books about Maratha history. She always asks about your health first.",
+        "location": "Bangalore"
+    },
+    {
+        "name": "Rajiv",
+        "relation": "Childhood Friend",
+        "description": "Your partner in crime for 50 years! Retired Bank Manager. You meet him daily at 6 PM at the Joggers Park. You both argue about cricket and politics but can't go a day without talking.",
+        "location": "Society Next Door"
+    },
+    {
+        "name": "Meera",
+        "relation": "Wife",
+        "description": "Your late wife (passed away 5 years ago). She was a school teacher. The jasmine plant in the balcony was planted by her. You often feel her presence when you listen to 'Lag Ja Gale'.",
+        "location": "Deceased"
+    },
+    {
+        "name": "Dr. Mehta",
+        "relation": "Doctor",
+        "description": "Your General Physician. Very kind but strict about salt intake. His clinic is in Viman Nagar.",
+        "location": "Viman Nagar"
+    },
+    {
+        "name": "Ramesh",
+        "relation": "Gardener",
+        "description": "He has been maintaining your garden for 10 years. Comes every Tuesday and Friday morning. He brings news from the village.",
+        "location": "Local"
+    }
+]
